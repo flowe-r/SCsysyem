@@ -1,0 +1,8 @@
+
+fastapi/.idea/*
+
+streamlit/.idea/*
+
+*.pyc
+
+.idea/*
